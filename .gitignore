@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Secrets — never commit your real API key (.env.example is the template)
+.env
+.env.*
+!.env.example
+
+# Local/editor/OS files
+*.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test/verification screenshots (regenerate with scripts/shot.mjs)
+scripts/shots/
